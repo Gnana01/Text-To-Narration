@@ -1,0 +1,5 @@
+#python dependencies
+ttn/
+
+#vscode settings .json files
+.vscode/
